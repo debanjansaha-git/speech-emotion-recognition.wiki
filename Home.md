@@ -12,21 +12,21 @@ Please feel free to nagivate through the various pages to understand the overvie
 ### Table of Contents:
 - [Introduction](Introduction)
 - [Dataset Information](Dataset-Information)
-  - Dataset Introduction
-  - Data Card
-  - Data Rights and Privacy
+  - [Dataset Introduction](Dataset-Information#dataset-introduction)
+  - [Data Card](Dataset-Information#data-card)
+  - [Data Rights and Privacy](Dataset-Information#data-rights-and-privacy)
 - Data Planning and Splits
 - [GitHub Repository](https://github.com/debanjansaha-git/speech-emotion-recognition/tree/main)
 - [Project Scope](Project-Scope)
-  - Problems
-  - Current Solutions
-  - Proposed Solutions
-    - Predictive Analytics and Monitoring Software
+  - [Problems](Project-Scope#problems)
+  - [Current Solutions](Project-Scope#current-solutions)
+  - [Proposed Solutions](Project-Scope#proposed-solutions)
+    - [Predictive Analytics and Monitoring Software](Project-Scope#predictive-analytics-and-monitoring-software)
 - Current Approach Flow Chart and Bottleneck Detection
 - [Metrics, Objectives, and Business Goals](Metrics)
-  - Business Goals
-  - Objectives
-  - Success Metrics
+  - [Business Goals](Metrics#business-goals)
+  - [Objectives](Metrics#objectives)
+  - [Success Metrics](Metrics#success-metrics)
 - [Failure Analysis](Failure-Analysis)
 - Deployment Infrastructure
   - Infrastructure Components
