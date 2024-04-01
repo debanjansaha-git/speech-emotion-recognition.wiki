@@ -28,16 +28,16 @@ Please feel free to nagivate through the various pages to understand the overvie
   - [Objectives](Metrics#objectives)
   - [Success Metrics](Metrics#success-metrics)
 - [Failure Analysis](Failure-Analysis)
-- Deployment Infrastructure
-  - Infrastructure Components
-    - GCP GKE Cluster
-    - Docker Containers
-    - MLFlow for Model Tracking
-    - Airflow for Orchestration
-  - Deployment Process
-    - CI/CD Pipeline
-    - Kubernetes Deployments
-    - MLFlow Integration
+- [Deployment Infrastructure](Deployment-Infrastructure)
+  - [Infrastructure Components](Deployment-Infrastructure#infrastructure-components)
+    - [GCP GKE Cluster](Deployment-Infrastructure#gcp-gke-cluster)
+    - [Docker Containers](Deployment-Infrastructure#docker-containers)
+    - [MLFlow for Model Tracking](Deployment-Infrastructure#mlflow-for-model-tracking)
+    - [Airflow for Orchestration](Deployment-Infrastructure#airflow-for-orchestration)
+  - [Deployment Process](Deployment-Infrastructure#deployment-process)
+    - [CI/CD Pipeline](Deployment-Infrastructure#cicd-pipeline)
+    - [Kubernetes Deployments](Deployment-Infrastructure#kubernetes-deployments)
+    - [MLFlow Integration](Deployment-Infrastructure#mlflow-integration)
 - Monitoring Plan
   - Monitoring Components
     - Model Performance Metrics
