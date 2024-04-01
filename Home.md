@@ -51,5 +51,5 @@ Please feel free to nagivate through the various pages to understand the overvie
 - Success and Acceptance Criteria
 - Timeline Planning
 - Additional Information
-  - References
+  - [References](References)
 
