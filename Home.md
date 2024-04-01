@@ -38,16 +38,16 @@ Please feel free to nagivate through the various pages to understand the overvie
     - [CI/CD Pipeline](Deployment-Infrastructure#cicd-pipeline)
     - [Kubernetes Deployments](Deployment-Infrastructure#kubernetes-deployments)
     - [MLFlow Integration](Deployment-Infrastructure#mlflow-integration)
-- Monitoring Plan
-  - Monitoring Components
-    - Model Performance Metrics
-    - Resource Utilization
-    - Data Quality Checks
-    - MLFlow Tracking
-    - Log Management
-  - Visualization and Reporting
-    - Grafana Dashboards
-    - Kibana Visualizations
+- [Monitoring Plan](Monitoring-Plan)
+  - [Monitoring Components](Monitoring-Plan#monitoring-components)
+    - [Model Performance Metrics](Monitoring-Plan#model-performance-metrics)
+    - [Resource Utilization](Monitoring-Plan#resource-utilization)
+    - [Data Quality Checks](Monitoring-Plan#data-quality-checks)
+    - [MLFlow Tracking](Monitoring-Plan#mlflow-tracking)
+    - [Log Management](Monitoring-Plan#log-management)
+  - [Visualization and Reporting](Monitoring-Plan#visualization-and-reporting)
+    - [Grafana Dashboards](Monitoring-Plan#grafana-dashboards)
+    - [Kibana Visualizations](Monitoring-Plan#kibana-visualizations)
 - Success and Acceptance Criteria
 - Timeline Planning
 - Additional Information
