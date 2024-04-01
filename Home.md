@@ -16,8 +16,8 @@ Please feel free to nagivate through the various pages to understand the overvie
   - Data Card
   - Data Rights and Privacy
 - Data Planning and Splits
-- GitHub Repository
-- Project Scope
+- [GitHub Repository](https://github.com/debanjansaha-git/speech-emotion-recognition/tree/main)
+- [Project Scope](Project-Scope)
   - Problems
   - Current Solutions
   - Proposed Solutions
