@@ -1,5 +1,12 @@
 # Welcome to the Speech Emotion Recognition (SER) wiki!
 
+● Team Member 1: Debanjan Saha
+● Team Member 2: Akhil Krishna Nair
+● Team Member 3: Venkatesh Gopinath Bogem
+● Team Member 4: Ajay Bana
+● Team Member 5: Sai Venkat Madamanchi
+● Team Member 6: Siddharth Banyal
+
 Please feel free to nagivate through the various pages to understand the overview of this project.
 
 ### Table of Contents:
