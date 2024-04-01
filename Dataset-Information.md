@@ -1,11 +1,11 @@
-2.1 Dataset Introduction:
+## Dataset Introduction:
 
 Our dataset comprises a diverse collection of audio samples sourced from renowned databases like the Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS), Toronto Emotional Speech Set (TESS), Surrey Audio-Visual Expressed Emotion (SAVEE), and Crowd Sourced Emotional Multimodal Actors Dataset (CREMA-D),  augmented with audio features to enhance the model's robustness across various demographics and contexts.
 
 
-2.2 Data Card:
+## Data Card:
 
-a. RAVDESS Dataset
+### a. RAVDESS Dataset
 
 Ryerson Audio-Visual Database of Emotional Speech and Song (RAVDESS)
 Speech audio-only files (16bit, 48kHz .wav) from the RAVDESS. Full dataset of speech and song, audio and video (24.8 GB) available from Zenodo. Construction and perceptual validation of the RAVDESS is described in the author’s Open Access paper in PLoS ONE [1].
@@ -39,7 +39,7 @@ Filename example: 03-01-06-01-02-01-12.wav
 
 Link to the original entire Dataset:- [RAVDESS](https://zenodo.org/records/1188976#.XsAXemgzaUk)
 
-b. TESS Dataset
+### b. TESS Dataset
 
 A study was done to analyse the recognition of emotional speech for a young and an old speaker. The TESS (Toronto Emotional Speech Set) [2] dataset is female only and is of very high-quality audio. For almost 20 hours, each actor individually recorded the stimuli in a sound-attenuating booth. Three female undergraduate students with normal hearing, listened to the recordings and categorized them into one of the seven emotions for each actor. Most of the other dataset is skewed towards male speakers and thus brings about a slightly imbalance representation, but not this one. Because of that, this dataset would serve a very good training dataset for the emotion classifier in terms of generalisation (not overfitting)
 
@@ -50,7 +50,7 @@ The dataset is organised such that each of the two female actor and their emotio
 Link to the original Dataset:- [TESS](https://tspace.library.utoronto.ca/handle/1807/24487)
 
 
-b. CREMA-D Dataset
+### c. CREMA-D Dataset
 
 The CREMA-D (Crowd Sourced Emotional Multimodal Actors) [3] dataset is an audio-visual dataset uniquely suited for the study of multi-modal emotion expression and perception, which consists of facial and vocal emotional expressions in sentences spoken in a range of basic emotional states, and can be used to probe other questions concerning the audio-visual perception of emotion. What's interesting is that this dataset is the sheer variety of data which helps train a model that can be generalised across new datasets. Many audio datasets use a limited number of speakers which leads to a lot of information leakage. CREMA-D has many speakers. For this fact, the CREMA-D is a very good dataset to use to ensure the model does not overfit.
 
@@ -59,7 +59,7 @@ CREMA-D is a data set of 7,442 original clips from 91 actors. These clips were f
 Link to the original Dataset:- [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D)
 
 
-d. SAVEE Dataset
+### d. SAVEE Dataset
 
 The SAVEE (Surrey Audio-Visual Expressed Emotion) [4] database was recorded from four native English male speakers (identified as DC, JE, JK, KL), postgraduate students and researchers at the University of Surrey aged from 27 to 31 years. Emotion has been described psychologically in discrete categories: anger, disgust, fear, happiness, sadness and surprise. This is supported by the cross-cultural studies of Ekman [5] and studies of automatic emotion recognition tended to focus on recognizing these [6-8]. The authors added neutral to provide recordings of 7 emotion categories. The text material consisted of 15 TIMIT [9] sentences per emotion: 3 common, 2 emotion-specific and 10 generic sentences that were different for each emotion and phonetically-balanced. The 3 common and 2 × 6 = 12 emotion-specific sentences were recorded as neutral to give 30 neutral sentences.
 
@@ -76,7 +76,7 @@ This results in a total of 120 utterances per speaker, for example:
 
 Link to the original Dataset:- [SAVEE](http://kahlan.eps.surrey.ac.uk/savee/)
 
-2.3 Data Rights and Privacy:
+## Data Rights and Privacy:
 
 Data Compliance: The dataset aligns with GDPR, exemplifying adherence to the highest standards of data protection and privacy.
 
