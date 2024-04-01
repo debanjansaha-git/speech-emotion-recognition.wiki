@@ -3,9 +3,9 @@
 Please feel free to nagivate through the various pages to understand the overview of this project.
 
 ### Table of Contents:
-* 1.	Introduction
-* 2.	Dataset Information	3
-* 2.1 Dataset Introduction:	3
+- Introduction
+- Dataset Information
+  - Dataset Introduction
 * 2.2 Data Card:	4
 * 2.3 Data Rights and Privacy:	6
 * 3.	Data Planning and Splits	6
