@@ -27,7 +27,7 @@ Please feel free to nagivate through the various pages to understand the overvie
   - Business Goals
   - Objectives
   - Success Metrics
-- Failure Analysis
+- [Failure Analysis](Failure-Analysis)
 - Deployment Infrastructure
   - Infrastructure Components
     - GCP GKE Cluster
