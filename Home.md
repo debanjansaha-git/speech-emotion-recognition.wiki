@@ -11,7 +11,7 @@ Please feel free to nagivate through the various pages to understand the overvie
 
 ### Table of Contents:
 - [Introduction](Introduction)
-- [Dataset Information](Dataset Information)
+- [Dataset Information](Dataset-Information)
   - Dataset Introduction
   - Data Card
   - Data Rights and Privacy
