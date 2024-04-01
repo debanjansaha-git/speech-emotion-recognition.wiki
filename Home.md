@@ -10,7 +10,7 @@
 Please feel free to nagivate through the various pages to understand the overview of this project.
 
 ### Table of Contents:
-- Introduction
+- [Introduction](Introduction)
 - Dataset Information
   - Dataset Introduction
   - Data Card
