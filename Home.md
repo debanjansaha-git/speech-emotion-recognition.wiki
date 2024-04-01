@@ -23,7 +23,7 @@ Please feel free to nagivate through the various pages to understand the overvie
   - Proposed Solutions
     - Predictive Analytics and Monitoring Software
 - Current Approach Flow Chart and Bottleneck Detection
-- Metrics, Objectives, and Business Goals
+- [Metrics, Objectives, and Business Goals](Metrics)
   - Business Goals
   - Objectives
   - Success Metrics
